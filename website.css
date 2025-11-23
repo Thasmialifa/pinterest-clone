@@ -1,0 +1,880 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+
+/* left nav bar */
+#parent{
+    position: fixed;
+    height: 735px;
+    width: 70px;
+    border-right: 2px solid whitesmoke;
+    background-color: white;
+    font-size: 25px;
+    z-index: 50;
+} 
+
+
+/* pintrest logo */
+.icon1 {
+  position:relative;
+  right: 30px;
+  bottom: 20px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+
+}
+/* icon design */
+.icon1 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon1:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon1 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap;
+  z-index: 999; 
+}
+
+/* hover effect */
+.icon1:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+
+/* home icon */
+
+.icon2 {
+  position:relative;
+  right: 35px;
+  bottom: 90px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+  z-index: 150; 
+}
+/* icon design */
+.icon2 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon2:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon2 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon2:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+/* compass logo */
+
+.icon3 {
+  position: relative;
+  right: 35px;
+  bottom: 160px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+}
+
+/* icon design */
+.icon3 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon3:hover i {
+  background: rgb(239, 239, 251);
+}
+/* card  */
+
+.icon3 ul{
+  height: 250px;
+  width: 200px;
+  background-color:white;
+  /* border-radius: 10px; */
+  line-height: 40px;
+  position: absolute;
+  top: 5px;
+  padding:30px;
+  text-indent: 10px;
+  margin-top: 20px;
+  margin-left: 3px;
+  box-shadow: 0px 0px 8px 0px  rgb(64, 63, 63);
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+.icon3>ul>li{
+  font-size: 20px;
+  font-weight: 500;
+  font-family:'Times New Roman', Times, serif;
+  
+
+
+}
+
+/* hidden text */
+.icon3 ul {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  bottom: -190px;
+  right: 140px; /* right side distance */
+  transform: translateY(-50%);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+  list-style: none;
+  
+}
+
+/* hover effect */
+.icon3:hover ul {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+
+
+/* square plus */
+
+.iconnew {
+  position: relative;
+    right: 35px;
+  bottom:370px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+  z-index: 150; 
+}
+/* icon design */
+.iconnew i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.iconnew:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.iconnew span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.iconnew:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+
+/* square plus */
+
+.icon4 {
+  position: relative;
+    right: 35px;
+  bottom: 155px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+  z-index: 150; 
+}
+/* icon design */
+.icon4 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon4:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon4 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon4:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+
+/* bell icon */
+
+.icon5 {
+  position: relative;
+    right: 35px;
+  bottom: 360px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+  z-index: 150; 
+}
+/* icon design */
+.icon5 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon5:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon5 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon5:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+/* message icon */
+
+.icon6 {
+  position: relative;
+    right: 35px;
+  bottom: 430px;
+  display: inline-block;
+  margin: 50px;
+  cursor: pointer;
+  z-index: 150; 
+}
+/* icon design */
+.icon6 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon6:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon6 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon6:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+
+/* settings */
+
+.icon7 {
+  position: relative;
+  right: 30px;
+  bottom: 350px;
+  display: inline-block;
+  margin: 40px;
+  cursor: pointer;
+  z-index: 999; 
+}
+
+/* icon design */
+.icon7 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 7px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon7:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon7 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 30px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon7:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 50px; 
+}
+/* 
+
+ /* search bar container */
+    #search {
+      position: fixed;
+      top: 0;
+      left: 70px;
+      height: 85px;
+      width: calc(100% - 70px);
+      background-color: white;
+      border-bottom: 2px solid white;
+      display: flex;
+      align-items: center;
+      padding-left: 15px;
+      z-index: 30; /* important to stay on top */
+    }
+
+    /* search input box */
+    #search > input {
+      height: 50px;
+      width: 1300px;
+      border: none;
+      border-radius: 10px;
+      background-color: rgb(245, 244, 250);
+      font-size: 16px;
+      padding-left: 40px;
+      color: black;
+      outline: none;
+    }
+
+    /* search icon */
+    #searchicon {
+      position: absolute;
+      left: 30px;
+      top: 33px;
+      color: gray;
+      font-size: 18px;
+    }
+
+    /* icon boxes (profile + arrow) */
+    .icon-box {
+      position: relative;
+      margin-left: 20px;
+      padding: 8px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* hover effect for icons */
+    .icon-box:hover {
+      background-color: rgb(230, 230, 230);
+    }
+
+    /* tooltip (hidden by default) */
+    .tooltip {
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: black;
+      color: white;
+      padding: 4px 8px;
+      font-size: 12px;
+      border-radius: 5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      white-space: nowrap;
+      z-index: 9999; /* ensures tooltip visible */
+    }
+
+    /* show tooltip on hover */
+    .icon-box:hover .tooltip {
+      opacity: 1;
+    }
+
+/* search history */
+
+#searchcontent{
+  position:sticky;
+  top: 50px;
+  height: 100px;
+  width: 1540px;
+  border-bottom: 2px solid black;
+  background-color:white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-color: white;
+  z-index: 20;
+}
+
+#searchcontent>ul {
+  
+  display: flex;          
+  list-style: none;      
+  gap: 30px;          
+  position: fixed;   
+  top: 40px;            
+  left: 100px;     
+  position: sticky;
+
+}
+
+#searchcontent > ul > li {
+  font-size: 18px;
+  cursor: pointer;
+ 
+}
+
+/* search option tab */
+#searchcontent>ul>li{
+    display:flex;
+    list-style: none;
+    align-self: center;
+  
+}
+
+
+
+/* mail logo*/
+
+.icon8 {
+  position: absolute;
+  bottom: 340px;
+  right: 300px;
+  display: inline-block;
+  margin: 60px;
+  cursor: pointer;
+  z-index: 999; 
+}
+
+/* icon design */
+.icon8 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 6px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon8:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon8 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 5px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon8:hover span {
+  visibility: visible;
+  opacity: 1;
+  left: 20px; 
+}
+
+/* down symbol */
+
+#down{
+    position: fixed;
+    top: 25px;
+    left: 1470px;
+    cursor: pointer;
+
+  }
+
+
+/*down logo*/
+
+.icon9 {
+  position: absolute;
+  bottom: 340px;
+  right: 500px;
+  display: inline-block;
+  margin: 60px;
+  cursor: pointer;
+  z-index: 999; 
+}
+
+/*  design */
+.icon9 i {
+
+  height: 40px;
+  width: 40px;
+  padding: 10px;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+/* add shadow when hovering the icon */
+.icon9:hover i {
+  background: rgb(239, 239, 251);
+}
+
+/* hidden text */
+.icon9 span {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  bottom: 10px; /* right side distance */
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity 0.3s, left 0.3s;
+  white-space: nowrap; 
+}
+
+/* hover effect */
+.icon9:hover span {
+  visibility: visible;
+  opacity: 1;
+  /* left: 20px;  */
+}
+
+
+
+/* image container */
+/* #image-container {
+  position: relative;
+display: flex;
+flex-direction: wrap;
+z-index: 1;
+
+}
+
+#image-container>img{
+  position: fixed;
+  bottom:60;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+} */
+
+
+
+/* image1 */
+/* 
+div>#im1{
+  position:absolute;
+  border-radius: 15px;
+  top: 15px;
+  left: 90px;
+  height: 280px;
+  width: 220px;
+} */
+
+
+#image-container {
+    position: relative;
+    top: 30px;
+    left: 40px;
+display: flex;
+flex-direction: wrap;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  z-index: 1;
+}
+
+#image-container>img{
+  position: fixed;
+  bottom:60;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+
+.image-box {
+  position: relative;
+  width: 250px;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Zoom image slightly on hover */
+.image-box:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay - dark effect background */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0); /* Transparent initially */
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+/* On hover, fade in with light black overlay */
+.image-box:hover .overlay {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.25); /* Light black overlay */
+}
+
+/* SAVE button */
+.save-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #e60023;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.save-btn:hover {
+  background-color: #ad081b;
+}
+
+/* SELECT button */
+.select-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.select-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Bottom-right icons */
+.bottom-icons {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.icon-box {
+  background-color: white;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+  position: relative;
+}
+
+.icon-box:hover {
+  transform: scale(1.1);
+}
+
+/* More actions menu */
+.more-menu {
+  position: absolute;
+  bottom: 45px;
+  right: 0;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  padding: 8px 0;
+  display: none;
+  flex-direction: column;
+  min-width: 120px;
+  z-index: 5;
+}
+
+.more-menu button {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 8px 15px;
+  width: 100%;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.more-menu button:hover {
+  background-color: #f2f2f2;
+}
+
+/* Show menu on hover */
+.icon-box.more:hover .more-menu {
+  display: flex;
+}
